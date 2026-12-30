@@ -10,7 +10,7 @@ export default async function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-10 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p className="flex items-center gap-3"><Image src="/logo-mark.png" alt="" width={36} height={36} className="h-[36px] w-[36px]" /><span className="font-serif text-xl tracking-[.28em] text-brown">DUALIS <span className="text-gold">STUDIO</span></span></p>
-          <p className="mt-2 text-sm">Decoração e produtos autorais.</p>
+          <p className="mt-2 text-sm">Duas mentes, infinitas possibilidades.</p>
         </div>
         <div className="flex gap-3">
           <Link href="/catalogo" className="btn-ghost">Ver catálogo</Link>
